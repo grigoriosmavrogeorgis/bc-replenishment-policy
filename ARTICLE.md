@@ -126,7 +126,7 @@ On a planning run: when projected inventory falls to 172, BC suggests a purchase
 | Average daily demand | 50 / day | sales, last 365 days |
 | Manufacturing lead time | 5 days | `Lead Time Calculation` (`<5D>`) |
 | Safety Stock | 120 | bc-safety-stock |
-| Shelf Life | 30 days | `Item."Shelf Life"` = `<30D>` |
+| Shelf life | 30 days | `Item."Expiration Calculation"` = `<30D>` |
 
 **Reorder Point** = (50 × 5) + 120 = 250 + 120 = **370**
 
