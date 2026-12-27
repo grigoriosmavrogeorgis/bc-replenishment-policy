@@ -46,7 +46,7 @@ Then:
 
 1. **Make-to-order** (Manufacturing Policy = Make-to-Order, or Reordering Policy = Order) → **Order**. Supply pegs to one demand; the three numbers don't apply. (Its components are make-to-stock and get advised on their own.)
 2. **Infrequent demand** (ADI ≥ threshold — Intermittent or Lumpy) → **Lot-for-Lot**. Order to each demand, hold no standing stock, no reorder point to defend.
-3. **Frequent demand with a reason to cap inventory** — a Shelf Life set, or a Maximum Inventory already set → **Maximum Qty.** Refill up to a ceiling; order quantity varies.
+3. **Frequent demand with a reason to cap inventory** — a shelf life set (`Item."Expiration Calculation"`), or a Maximum Inventory already set → **Maximum Qty.** Refill up to a ceiling; order quantity varies.
 4. **Frequent demand, no cap** → **Fixed Reorder Qty.** Order the fixed EOQ each time stock crosses the reorder point — the classic make-to-stock buy.
 
 The recommendation is deterministic and every input is logged. Thresholds live on the setup card.
