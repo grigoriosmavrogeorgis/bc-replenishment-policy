@@ -11,9 +11,9 @@ A free, MIT-licensed Business Central extension that does the one job the other 
 
 This is the capstone of a four-part replenishment set. The first three compute the numbers; this one decides the policy that reads them:
 
-- [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock) — how much buffer to hold (50100-50199)
-- [bc-eoq-calculator](https://github.com/GmsoftLtd/bc-eoq-calculator) — how much to order (50200-50299)
-- [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point) — when to order (50300-50399)
+- [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock) — how much buffer to hold (50100-50199)
+- [bc-eoq-calculator](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator) — how much to order (50200-50299)
+- [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point) — when to order (50300-50399)
 - **bc-replenishment-policy** — which policy ties them together (50400-50499)
 
 ---
@@ -75,7 +75,7 @@ This extension **reads** `Safety Stock Quantity`, `Reorder Point`, `Reorder Quan
 
 ### From a packaged .app
 
-Releases (when available) at the [Releases page](https://github.com/GmsoftLtd/bc-replenishment-policy/releases).
+Releases (when available) at the [Releases page](https://github.com/grigoriosmavrogeorgis/bc-replenishment-policy/releases).
 
 ## Usage
 
@@ -135,7 +135,7 @@ Without parameters, all inventory items are advised. Whether the recommended pol
 ## Related
 
 - [Inside Business Central — blog](https://insidebusinesscentral.com)
-- The set: [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock), [bc-eoq-calculator](https://github.com/GmsoftLtd/bc-eoq-calculator), [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point)
+- The set: [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock), [bc-eoq-calculator](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator), [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point)
 - Microsoft Learn: [Design details: Planning parameters](https://learn.microsoft.com/dynamics365/business-central/design-details-planning-parameters) and [Reordering policies](https://learn.microsoft.com/dynamics365/business-central/design-details-reordering-policies)
 
 ## License

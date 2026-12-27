@@ -12,9 +12,9 @@ We'll cover what each policy does, which of the three numbers it consumes, how t
 
 ## The three numbers, in one sentence each
 
-- **Safety Stock** (`Item."Safety Stock Quantity"`) — the buffer that absorbs variability in demand and lead time so a normal wobble doesn't become a stockout. Computed by [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock) with the Z-score method.
-- **Reorder Point** (`Item."Reorder Point"`) — the on-hand level that triggers replenishment: expected demand during the lead time, plus safety stock. Computed by [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point).
-- **Order Quantity / EOQ** (`Item."Reorder Quantity"`) — how much to order when you do order, balancing the cost of ordering against the cost of holding. Computed by [bc-eoq-calculator](https://github.com/GmsoftLtd/bc-eoq-calculator) with the Wilson formula.
+- **Safety Stock** (`Item."Safety Stock Quantity"`) — the buffer that absorbs variability in demand and lead time so a normal wobble doesn't become a stockout. Computed by [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock) with the Z-score method.
+- **Reorder Point** (`Item."Reorder Point"`) — the on-hand level that triggers replenishment: expected demand during the lead time, plus safety stock. Computed by [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point).
+- **Order Quantity / EOQ** (`Item."Reorder Quantity"`) — how much to order when you do order, balancing the cost of ordering against the cost of holding. Computed by [bc-eoq-calculator](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator) with the Wilson formula.
 
 ```
 Reorder Point = (Average Daily Demand × Lead Time) + Safety Stock
@@ -206,7 +206,7 @@ So a single make-to-order machine fans out into **three different policies**: Or
 
 ## Putting it on one screen
 
-Reasoning through ADI, CV², three numbers and a decision tree per item is exactly the kind of thing a small extension should do for you. The free **[bc-replenishment-policy](https://github.com/GmsoftLtd/bc-replenishment-policy)** advisor adds an Item Card action that:
+Reasoning through ADI, CV², three numbers and a decision tree per item is exactly the kind of thing a small extension should do for you. The free **[bc-replenishment-policy](https://github.com/grigoriosmavrogeorgis/bc-replenishment-policy)** advisor adds an Item Card action that:
 
 1. Reads the three numbers already on the item (`Safety Stock Quantity`, `Reorder Point`, `Reorder Quantity`) and shows them together.
 2. Classifies the item's demand from posted sales (ADI, CV², pattern).
@@ -222,10 +222,10 @@ The maths told you *what* the numbers are. This tells you *which policy reads th
 
 ## The set
 
-- [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock) — how much buffer to hold
-- [bc-eoq-calculator](https://github.com/GmsoftLtd/bc-eoq-calculator) — how much to order
-- [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point) — when to order
-- [bc-replenishment-policy](https://github.com/GmsoftLtd/bc-replenishment-policy) — which policy ties them together
+- [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock) — how much buffer to hold
+- [bc-eoq-calculator](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator) — how much to order
+- [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point) — when to order
+- [bc-replenishment-policy](https://github.com/grigoriosmavrogeorgis/bc-replenishment-policy) — which policy ties them together
 
 Microsoft Learn: [Design details — Reordering policies](https://learn.microsoft.com/dynamics365/business-central/design-details-reordering-policies) · [Planning parameters](https://learn.microsoft.com/dynamics365/business-central/design-details-planning-parameters)
 
